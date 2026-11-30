@@ -26,16 +26,14 @@ export default function MaintenancePage() {
         />
 
         <div style={{ fontSize: '2.5rem' }} aria-hidden="true">
-          🛠️
+          GOODBYE
         </div>
 
         <h1 style={{ margin: '8px 0 12px', fontSize: '1.6rem' }}>
-          Under Maintenance
+          Program Ended Thanks for participating, See you next Year !!
         </h1>
 
         <p style={{ margin: 0, lineHeight: 1.6, color: 'var(--muted)' }}>
-          The leaderboard is being updated. We will be back shortly. Your
-          progress and ranks are safe. Please check again in a little while.
         </p>
       </div>
     </main>
