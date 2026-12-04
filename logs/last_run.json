@@ -1,18 +1,60 @@
 {
-  "run_at": "2026-12-04T03:33:16+00:00",
+  "run_at": "2026-12-04T09:26:54+00:00",
   "tracks": {
     "student": {
-      "duration_seconds": 154,
+      "duration_seconds": 498,
       "students": 500,
       "scraped_this_run": 207,
       "locked_students": 292,
       "status_counts": {
-        "ok": 499,
+        "ok": 491,
+        "error": 8,
         "private": 1
       },
       "solutions_error": null,
       "skipped_sheet_rows": [],
-      "failures": []
+      "failures": [
+        {
+          "row": 8,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 10,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 13,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 23,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 24,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 26,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 31,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        },
+        {
+          "row": 34,
+          "status": "error",
+          "error": "HTTPSConnectionPool(host='www.skills.google', port=443): Read timed out. (read timeout=20)"
+        }
+      ]
     },
     "developer": {
       "duration_seconds": 9,
