@@ -1,14 +1,13 @@
 {
-  "run_at": "2026-12-05T06:32:54+00:00",
+  "run_at": "2026-12-05T12:33:03+00:00",
   "tracks": {
     "student": {
-      "duration_seconds": 137,
+      "duration_seconds": 145,
       "students": 500,
-      "scraped_this_run": 199,
+      "scraped_this_run": 207,
       "locked_students": 292,
       "status_counts": {
-        "ok": 491,
-        "error": 8,
+        "ok": 499,
         "private": 1
       },
       "solutions_error": null,
