@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-11T09:51:59+00:00",
+  "run_at": "2026-12-11T15:33:01+00:00",
   "tracks": {
     "student": {
-      "duration_seconds": 135,
+      "duration_seconds": 140,
       "students": 500,
-      "scraped_this_run": 208,
+      "scraped_this_run": 207,
       "locked_students": 292,
       "status_counts": {
         "ok": 499,
@@ -12,16 +12,10 @@
       },
       "solutions_error": null,
       "skipped_sheet_rows": [],
-      "failures": [
-        {
-          "row": 275,
-          "status": "private",
-          "error": "HTTP 403"
-        }
-      ]
+      "failures": []
     },
     "developer": {
-      "duration_seconds": 8,
+      "duration_seconds": 10,
       "students": 14,
       "scraped_this_run": 10,
       "locked_students": 4,
