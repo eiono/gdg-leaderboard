@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-25T06:32:36+00:00",
+  "run_at": "2026-12-25T12:32:34+00:00",
   "tracks": {
     "student": {
-      "duration_seconds": 120,
+      "duration_seconds": 121,
       "students": 500,
       "scraped_this_run": 207,
       "locked_students": 292,
